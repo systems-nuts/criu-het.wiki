@@ -1,8 +1,8 @@
 ## Environment
 <t>In order to use the H-Container smoothly, the kernel version of each machine should be the same. If two machine has a different kernel version, the Cgroup setup could be different, which may cause the CRIU migration to fail. An example: [CRIU issues 453](https://github.com/checkpoint-restore/criu/issues/453)
 <br><br> In our test case:
-- x84-64 : 4.15.0-96-generic
-- aarch64: 4.15.10
+- x84-64 : Linux version 4.15.0-96-generic 
+- aarch64: Linux version 4.15.10 
 
 ## CRIU-het  
 1. Dependency
