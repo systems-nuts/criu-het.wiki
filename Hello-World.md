@@ -15,7 +15,7 @@ $ cd hello ; cp popcorn-hello_aarch64 popcorn-hello
 ### open another shell to run this program
 new shell $ ./popcorn-hello 
 $ ps -A | grep popcorn-hellp # which return the PID of the process, for example 12345
-$ criu-het dump -t 12345 -arch x86-64 -j --shell-job 
+$ criu-het dump -t 12345 --arch x86-64 -j 
 ### the HelloWorld program has been dumped, copy entire directory to the target machine
 $ cd .. ; scp -r hello $user@ip:/tmp
 $ ssh $user@ip
