@@ -12,7 +12,7 @@ $ cd /tmp
 $ git clone https://github.com/systems-nuts/hcontainer-redis.git
 $ cp -r hcontainer-redis/redis-het . 
 $ cd redis-het ; cp redis-server_x86-64 redis-server
-$ ./popcorn-redis &
+$ ./redis-server &
 $ ps -A | grep redis-server # which return the PID of the process, for example 12345
 $ ./redis-cli set popcorn nrocpop
 $ criu-het dump -t 12345 --arch x86-64 -j --tcp-established
