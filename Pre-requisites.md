@@ -27,7 +27,8 @@ $ git clone https://github.com/systems-nuts/hcontainer-hello.git
 $ git clone https://github.com/systems-nuts/hcontainer-redis.git
 ```
 ## Popcorn-Compiler (optional)
-check the README
+check the [README](https://github.com/systems-nuts/popcorn-compiler/blob/criu/README) about how to install the popcorn compiler toolchain. 
 ```
 $ git clone  https://github.com/systems-nuts/popcorn-compiler.git
+$ git checkout criu 
 ```
