@@ -12,7 +12,8 @@ $ cd /tmp
 $ git clone https://github.com/systems-nuts/hcontainer-redis.git
 $ cp -r hcontainer-redis/redis-het . 
 $ cd redis-het ; cp redis-server_x86-64 redis-server
-$ ./redis-server &
+$ ./redis-server --protected-mode no # it will occupy the shell
+start a new shell
 $ ps -A | grep redis-server # which return the PID of the process, for example 12345
 $ ./redis-cli set popcorn nrocpop
 $ criu-het dump -t 12345 --arch aarch64 -j --tcp-established
@@ -26,9 +27,10 @@ On aarch64 machine:
 ```
 $ cd /tmp
 $ cd redis-het ; cp redis-server_aarch64 redis-server
-$ criu-het restore -j --tcp-established # the process has been successfully restored
+$ criu-het restore -j --tcp-established # the process has been successfully restored, and it will occupy current shell
+start a new shell
 $ ps -A|grep redis-server
-$ exit # back to the x86-64 machine
+# back to the x86-64 machine
 ```
 <br>
 On x86-64 machine: 
