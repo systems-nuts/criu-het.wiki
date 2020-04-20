@@ -1,8 +1,8 @@
 ## Environment
 <t>In order to use the H-Container smoothly, the kernel version of each machine should be the same. If two machine has a different kernel version, the Cgroup setup could be different, which may cause the CRIU migration to fail. An example: [CRIU issues 453](https://github.com/checkpoint-restore/criu/issues/453)
 <br><br> In our test case:
-- x84-64 : TODO 
-- aarch64: TODO <br>
+- x84-64 : 4.15.0-96-generic
+- aarch64: 4.15.10
 
 ## CRIU-het  
 1. Dependency
@@ -20,7 +20,7 @@ $ make install
 ## Test Binary 
 1. Popcorn Hello World
 ```
-TODO: push helloworld to git
+$ git clone https://github.com/systems-nuts/hcontainer-hello.git
 ```
 2. Popcorn Redis Server
 ```
