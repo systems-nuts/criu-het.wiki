@@ -1,1 +1,37 @@
-Pre-requisite: 
+## Environment
+In order to use the H-Container smoothly, the kernel version of each machine should be the same. If two machine has a different kernel version, the Cgroup setup could be different, which may cause the CRIU migration to fail. An example: [CRIU issues 453](https://github.com/checkpoint-restore/criu/issues/453)
+<br><br> In our test case:
+- x84-64 : TODO 
+- aarch64: TODO <br>
+
+## CRIU-het  
+1. Dependency
+```
+$ sudo apt-get update ; sudo apt-get install -y protobuf-c-compiler libprotobuf-c-dev gcc build-essential    
+bsdmainutils python git-core asciidoc make htop curl supervisor cgroup-lite libapparmor-dev libseccomp-dev   
+libprotobuf-dev libaio-dev apparmor libnet1-dev protobuf-compiler python-protobuf libnl-3-dev libcap-dev
+```
+2. Install and Compile
+```
+$ git clone https://github.com/systems-nuts/criu-het.git 
+$ make 
+$ make install
+```
+## Test Binary 
+1. Popcorn Hello World
+```
+TODO: push helloworld to git
+```
+2. Popcorn Redis Server
+```
+$ git clone https://github.com/systems-nuts/hcontainer-redis.git
+```
+3. Popcorn Gzip Server
+```
+$ git clone https://github.com/systems-nuts/hcontainer-gzip.git
+```
+## Popcorn-Compiler (optional)
+check the README
+```
+$ git clone  https://github.com/systems-nuts/popcorn-compiler.git
+```
