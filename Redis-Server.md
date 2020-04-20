@@ -61,7 +61,7 @@ go to workdir
 $ cd /tmp/redis-het
 ```
 using redis-cli to connect the restored Redis server in aarch64 machine<br>
--h flag following the Redis server host IP. <br> get will return the value of key(popcorn)
+"-h" flag following the Redis server host IP. <br> "get" will return the value of key(popcorn)
 ```
 $ ./redis-cli -h $ip(aarch64 machine) get popcorn # this will return "nrocpop"
 ```
