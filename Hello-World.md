@@ -38,7 +38,7 @@ Go to the workdir and change the binary file
 $ cd /tmp
 $ cd hello ; cp popcorn-hello_x86-64 popcorn-hello
 ```
-start restore the application
+restore the application
 ```
 $ criu-het restore -j  #the process has been successfully restored
 ```
