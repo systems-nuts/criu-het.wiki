@@ -11,18 +11,18 @@ $ sudo apt-get update ; sudo apt-get install -y protobuf-c-compiler libprotobuf-
 bsdmainutils python git-core asciidoc make htop curl supervisor cgroup-lite libapparmor-dev libseccomp-dev   
 libprotobuf-dev libaio-dev apparmor libnet1-dev protobuf-compiler python-protobuf libnl-3-dev libcap-dev
 ```
-2. Install and Compile 
+2. Install and Compile [CRIU-het](https://github.com/systems-nuts/criu-het/blob/crit-in-criu/README.md)
 ```
 $ git clone https://github.com/systems-nuts/criu-het.git 
 $ make 
 $ make install
 ```
 ## Test Binary 
-1. Popcorn Hello World
+1. Popcorn [Hello World](https://github.com/systems-nuts/hcontainer-hello)
 ```
 $ git clone https://github.com/systems-nuts/hcontainer-hello.git
 ```
-2. Popcorn Redis Server
+2. Popcorn [Redis Server](https://github.com/systems-nuts/hcontainer-redis)
 ```
 $ git clone https://github.com/systems-nuts/hcontainer-redis.git
 ```
@@ -32,3 +32,7 @@ check the [README](https://github.com/systems-nuts/popcorn-compiler/blob/criu/RE
 $ git clone  https://github.com/systems-nuts/popcorn-compiler.git
 $ git checkout criu 
 ```
+There are more material: 
+1. A [H-Container Tutorial](https://github.com/systems-nuts/hcontainer-tutorial) based on Docker 
+2. A test script of [Redis Server Migration On AWS](https://github.com/systems-nuts/hcontainer-redis-aws)
+3. H-Container [Paper](https://dl.acm.org/doi/10.1145/3381052.3381321) 
