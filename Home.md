@@ -10,6 +10,6 @@ Several wiki pages you may want to read:
   - [[Pre-requisites|Pre-requisites]]
 - Example
   - [[Hello-World|Hello-World]]
-  - [[Popcorn-Redis|Popcorn-Redis]]
+  - [[Redis Server|Redis Server]]
 - Troubleshooting
   - [[Common Issues|Common Issues]]
