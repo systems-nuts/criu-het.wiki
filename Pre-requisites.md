@@ -32,7 +32,3 @@ check the [README](https://github.com/systems-nuts/popcorn-compiler/blob/criu/RE
 $ git clone  https://github.com/systems-nuts/popcorn-compiler.git
 $ git checkout criu 
 ```
-## More
-1. We provide a [H-Container Tutorial](https://github.com/systems-nuts/hcontainer-tutorial) based on Docker 
-2. We provede a test script of [Redis Server Migration On AWS](https://github.com/systems-nuts/hcontainer-redis-aws)
-3. H-Container [Paper](https://dl.acm.org/doi/10.1145/3381052.3381321) 
