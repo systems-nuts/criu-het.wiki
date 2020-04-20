@@ -7,7 +7,7 @@ H-Container can be run on real hardware or virtual machines. More important, it 
 Several wiki pages you may want to read:
 
 - Setup
-  - [[Pre-requirement |Pre-requirement]]
+  - [[Pre-requisite|Pre-requisite]]
   - [[CRIU-het setup|CRIU-het setup]]
 - Example
   - [[Hello-World|Hello-World]]
