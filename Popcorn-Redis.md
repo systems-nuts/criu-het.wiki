@@ -11,9 +11,9 @@ On x86-64 machine:
 $ cd /tmp
 $ git clone https://github.com/systems-nuts/hcontainer-redis.git
 $ cp -r hcontainer-redis/redis-het . 
-$ cd redis-het ; cp popcorn-redis_x86-64 popcorn-redis 
+$ cd redis-het ; cp redis-server_x86-64 redis-server
 $ ./popcorn-redis &
-$ ps -A | grep popcorn-redis # which return the PID of the process, for example 12345
+$ ps -A | grep redis-server # which return the PID of the process, for example 12345
 $ ./redis-cli set popcorn nrocpop
 $ criu-het dump -t 12345 --arch x86-64 -j --tcp-established
 ### the Redis program has been dumped, copy entire directory to the target machine
@@ -25,9 +25,9 @@ On aarch64 machine:
 
 ```
 $ cd /tmp
-$ cd redis-het ; cp popcorn-redis_aarch64 popcorn-redis
+$ cd redis-het ; cp redis-server_aarch64 redis-server
 $ criu-het restore -j --tcp-established # the process has been successfully restored
-$ ps -A|grep popcorn-redis 
+$ ps -A|grep redis-server
 $ exit # back to the x86-64 machine
 ```
 <br>
