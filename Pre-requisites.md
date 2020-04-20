@@ -1,5 +1,5 @@
 ## Environment
-In order to use the H-Container smoothly, the kernel version of each machine should be the same. If two machine has a different kernel version, the Cgroup setup could be different, which may cause the CRIU migration to fail. An example: [CRIU issues 453](https://github.com/checkpoint-restore/criu/issues/453)
+<t>In order to use the H-Container smoothly, the kernel version of each machine should be the same. If two machine has a different kernel version, the Cgroup setup could be different, which may cause the CRIU migration to fail. An example: [CRIU issues 453](https://github.com/checkpoint-restore/criu/issues/453)
 <br><br> In our test case:
 - x84-64 : TODO 
 - aarch64: TODO <br>
