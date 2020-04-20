@@ -8,7 +8,6 @@ Several wiki pages you may want to read:
 
 - Setup
   - [[Pre-requisites|Pre-requisites]]
-  - [[CRIU-het setup|CRIU-het setup]]
 - Example
   - [[Hello-World|Hello-World]]
   - [[Popcorn-Redis|Popcorn-Redis]]
