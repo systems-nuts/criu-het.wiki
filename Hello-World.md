@@ -4,7 +4,9 @@ Pre-requisites:
 - Workdir: /tmp
 - HelloWorld binary: [hellowolrd](https://github.com/systems-nuts/hcontainer-hello)
 - CRIU-het 
-On aarch64 machine
+<br> 
+On aarch64 machine: 
+
 ```
 $ cd /tmp
 $ git clone https://github.com/systems-nuts/hcontainer-hello.git
@@ -16,7 +18,9 @@ $ criu-het dump -t 12345 -arch x86-64 -j # the HelloWorld program has been dumpe
 $ cd .. ; scp -r hello $user@ip:/tmp
 $ ssh $user@ip
 ```
-On x86-64 machine
+<br>
+On x86-64 machine:
+
 ```
 $ cd /tmp
 $ cd hello ; cp popcorn-hello_x86-64 popcorn-hello
