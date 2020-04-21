@@ -29,7 +29,7 @@ $ git clone https://github.com/systems-nuts/hcontainer-hello.git
 $ git clone https://github.com/systems-nuts/hcontainer-redis.git
 ```
 ## Popcorn-Compiler (optional)
-check the [README](https://github.com/systems-nuts/popcorn-compiler/blob/criu/README) Cabout how to install the popcorn compiler toolchain, with Popcorn Compiler toolchain, you can use your own program to do heterogeneous migration. Note: Popcorn Compiler only supports C language and Popcorn library. The program should be static linked. 
+check the [README](https://github.com/systems-nuts/popcorn-compiler/blob/criu/README) about how to install the popcorn compiler toolchain, with Popcorn Compiler toolchain, you can use your own program to do heterogeneous migration. Note: Popcorn Compiler only supports C language and Popcorn library. The program should be static linked. 
 ```
 $ git clone  https://github.com/systems-nuts/popcorn-compiler.git
 $ git checkout criu 
