@@ -5,7 +5,7 @@
 - aarch64: Linux version 4.15.10 
 
 ## CRIU-het  
-Please install CRIU-het on both of the machines that going to be used for heterogeneous migration
+Please install CRIU-het on both machines that going to be used for heterogeneous migration
 1. Dependency 
 ```
 $ sudo apt-get update ; sudo apt-get install -y protobuf-c-compiler libprotobuf-c-dev gcc build-essential    
@@ -19,6 +19,7 @@ $ make
 $ make install
 ```
 ## Test Binary 
+Only host machine needs to install the test binary. 
 1. Popcorn [Hello World](https://github.com/systems-nuts/hcontainer-hello)
 ```
 $ git clone https://github.com/systems-nuts/hcontainer-hello.git
