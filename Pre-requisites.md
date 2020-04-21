@@ -34,4 +34,4 @@ Check the [README](https://github.com/systems-nuts/popcorn-compiler/blob/criu/RE
 $ git clone  https://github.com/systems-nuts/popcorn-compiler.git
 $ git checkout criu 
 ```
-**Note**: Popcorn Compiler only supports C language and Popcorn library. The program should be static linked
+**Note**: Popcorn Compiler only supports C language and Popcorn library and the program should be statically linked.
