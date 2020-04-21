@@ -5,6 +5,7 @@
 - aarch64: Linux version 4.15.10 
 
 ## CRIU-het  
+Please install CRIU-het on both of the machines that going to be used for heterogeneous migration
 1. Dependency 
 ```
 $ sudo apt-get update ; sudo apt-get install -y protobuf-c-compiler libprotobuf-c-dev gcc build-essential    
