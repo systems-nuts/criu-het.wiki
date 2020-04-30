@@ -1,8 +1,12 @@
-Welcome to the criu-het wiki!
+Welcome to the criu-het (CRIUHET) wiki!
 
 The goal of this project is to implement process migration among different ISA CPU completely in userspace, without any Linux kernel patch (which is required instead by other projects, e.g., Popcorn Linux).
 
-H-Container runs on real hardware or virtual machines. More important, it is super easy to deploy. 
+CRIUHET runs on real hardware or virtual machines. More important, it is super easy to deploy. 
+
+The following page has already few instructions
+https://github.com/systems-nuts/criu-het
+TODO: how to install on two machine (VMs) how to do the various step for migration (eventually using scripts)
 
 Several wiki pages you may want to read:
 
