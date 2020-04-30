@@ -1,8 +1,8 @@
 Welcome to the criu-het wiki!
 
-The goal of this project is to implement a heterogeneous migration in userspace.
+The goal of this project is to implement process migration among different ISA CPU completely in userspace, without any Linux kernel patch (which is required instead by other projects, e.g., Popcorn Linux).
 
-H-Container can be run on real hardware or virtual machines. More important, it is super easy to deploy. 
+H-Container runs on real hardware or virtual machines. More important, it is super easy to deploy. 
 
 Several wiki pages you may want to read:
 
