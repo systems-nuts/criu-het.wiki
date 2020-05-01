@@ -13,8 +13,7 @@ Several wiki pages you may want to read:
 - Example
   - [[Hello-World|Hello-World]]
   - [[Redis Server|Redis Server]]
-- Troubleshooting
-  - [[Common Issues|Common Issues]]
+
 
 ## More
 1. We provide a [H-Container Tutorial](https://github.com/systems-nuts/hcontainer-tutorial) based on Docker 
