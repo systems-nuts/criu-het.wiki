@@ -4,9 +4,9 @@ The goal of this project is to implement process migration among different ISA C
 
 CRIUHET runs on real hardware or virtual machines. More important, it is super easy to deploy. 
 
-The following page has already few instructions
-https://github.com/systems-nuts/criu-het
-Build VM page shows how to build two machines (VMs), and follow the Pre-requisites page, you can set up and install the CRIUHET. Following two examples, namely Hello-World and Redis Server explain how to do the various step for migration (eventually using scripts), the script for is available at [Popcorn-Tutorial-NonDocker-Migration](https://github.com/systems-nuts/hcontainer-tutorial/tree/master/non-docker-migration) along with other scripts, including [CRIUHET-live_migration](https://github.com/systems-nuts/hcontainer-tutorial/tree/master/live-migration) and [Docker_migration](https://github.com/systems-nuts/hcontainer-tutorial/blob/master/README.md) <br>
+The following page has already few instructions <br>
+https://github.com/systems-nuts/criu-het <br>
+[[Build VM|Build VM]] page shows how to build two machines (VMs), and follow the [[Pre-requisites|Pre-requisites]] page, you can set up and install the CRIUHET. There are two examples, namely [[Hello-World|Hello-World]] and [[Redis Server|Redis Server]] explain how to do the various step for migration (eventually using scripts)<br> The scripts are available at [Popcorn-Tutorial-NonDocker-Migration](https://github.com/systems-nuts/hcontainer-tutorial/tree/master/non-docker-migration) along with other scripts, including [CRIUHET-live_migration](https://github.com/systems-nuts/hcontainer-tutorial/tree/master/live-migration) and [Docker_migration](https://github.com/systems-nuts/hcontainer-tutorial/blob/master/README.md) <br>
 Several wiki pages you may want to read:
 
 - Setup
