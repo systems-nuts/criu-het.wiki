@@ -1,10 +1,11 @@
 Welcome to the **criu-het** (CRIUHET) wiki!
 
-The goal of this project is to implement **process migration among different ISA CPUs** completely in userspace, without any Linux kernel patch (which is required instead by other projects, e.g., Popcorn Linux).
-
-**CRIUHET** runs on bare metal or on virtual machines. More important, it is very easy to deploy. 
+The goal of this project is to implement **process migration among different ISA CPUs** completely in userspace, without any Linux kernel patch (which is required instead by other projects, e.g., Popcorn Linux). 
+**CRIUHET** runs on bare metal or on virtual machines. More important, it is very easy to deploy!
 
 The following page has already few instructions https://github.com/systems-nuts/criu-het <br><br>
+
+
 [[Build your VM|Build your VM]] page shows how to build two machines (VMs), and follow the [[Pre-requisites|Pre-requisites]] page, you can set up and install the CRIUHET. There are two examples, namely [[Hello-World|Hello-World]] and [[Redis Server|Redis Server]] explain how to do the various steps for migration (eventually using scripts)<br><br> The scripts are available at [Popcorn-Tutorial-NonDocker-Migration](https://github.com/systems-nuts/hcontainer-tutorial/tree/master/non-docker-migration) along with other scripts, including [CRIUHET-live_migration](https://github.com/systems-nuts/hcontainer-tutorial/tree/master/live-migration) and [Docker_migration](https://github.com/systems-nuts/hcontainer-tutorial/blob/master/README.md) <br><br>
 Several wiki pages you may want to read:
 
