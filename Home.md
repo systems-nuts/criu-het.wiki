@@ -8,7 +8,7 @@ Few instructions can be found at [https://github.com/systems-nuts/criu-het](http
 **CRIUHET** is the result of a collaboration between different groups (systems-nuts/Stevens and SSRG/VT).
 
 # Overview
-[[Build your VM|Build your VM]] page explains how to build two virtual machines (VMs), one x86_64 and one aarch64. Although **CRIUHET** can be tested on bare-metal, someone may prefer to use VMs, creating the VMs is optional. The [[Pre-requisites|Pre-requisites]] page explains how to install **CRIUHET**, on VMs or on two real-machines -- there is no actual difference in the procedure.
+[[Build your VM|Build your VM]] page explains how to build two virtual machines (VMs), one x86_64 and one aarch64. Although **CRIUHET** can be tested on bare-metal, someone may prefer to use VMs, creating the VMs is optional. The [[CRIUHET Installation|CRIUHET Installation]] page explains how to install **CRIUHET**, on VMs or on two real-machines -- there is no actual difference in the procedure.
 
 There are two examples, namely [[Hello-World|Hello-World]] and [[Redis Server|Redis Server]]. For each example, the instruction guides you through the various steps for migration (eventually using scripts).
 The scripts are available at [Popcorn-Tutorial-NonDocker-Migration](https://github.com/systems-nuts/hcontainer-tutorial/tree/master/non-docker-migration) along with other scripts, including [CRIUHET-live_migration](https://github.com/systems-nuts/hcontainer-tutorial/tree/master/live-migration) and [Docker_migration](https://github.com/systems-nuts/hcontainer-tutorial/blob/master/README.md).
@@ -16,7 +16,7 @@ The scripts are available at [Popcorn-Tutorial-NonDocker-Migration](https://gith
 Available Wiki pages:
 - Setup
   - [[Build your VM|Build your VM]] (optional)
-  - [[Pre-requisites|Pre-requisites]]
+  - [[CRIUHET Installation|CRIUHET Installation]]
 - Examples
   - [[Hello-World|Hello-World]]
   - [[Redis Server|Redis Server]]
