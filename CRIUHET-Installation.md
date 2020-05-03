@@ -6,7 +6,7 @@ In our test case we used the following with identical Cgroup configuration
 - aarch64: Linux version 4.15.10 
 
 CGROUP kernel configuration should be identical for the two Linux kernels. <br>
-How to check your kernel CGroup configuration? 
+How to check your kernel CGROUP configuration? 
 ```
 cat /boot/config_$YOUR_KERNEL | grep CGROUP
 ```
@@ -33,8 +33,9 @@ CONFIG_NAMESPACES=y
 ```
 Or you can use other ways to check the identical Cgroup setup of two machines. 
 ```
+#check the CGROUP subsystem
 ls /sys/fs/cgroup
-# or
+#or through the /proc interface
 cat /proc/cgroups
 ```
 We strongly encourage to use the same kernel configuration
