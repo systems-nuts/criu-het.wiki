@@ -49,7 +49,10 @@ vim /etc/network/interfaces
 #    iface $net_interface inet static  
 #        address 10.4.4.100
 #        netmask 255.255.255.0
-/etc/init.d/networking restart
+
+/etc/init.d/networking restart 
+#Restart the network service
+
 vim /etc/resolve.conf
 #Following is an example setup
 #If your DNS server support DDNS, otherwise please check your DNS server
@@ -96,9 +99,12 @@ vim /etc/network/interfaces
 #Following is an example setup. make sure address is in the same LAN with your host machine
 #the $net_interface can be observed by command ifconfig
 #    iface $net_interface inet static  
-#        address 10.4.4.100
+#        address 10.4.4.101
 #        netmask 255.255.255.0
-/etc/init.d/networking restart
+
+/etc/init.d/networking restart 
+#Restart the network service
+
 vim /etc/resolve.conf
 #Following is an example setup
 #If your DNS server support DDNS, otherwise please check your DNS server
