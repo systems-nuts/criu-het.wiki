@@ -6,8 +6,7 @@ In our test case we used the following with identical Cgroup configuration
 - aarch64: Linux version 4.15.10 
 
 CGROUP kernel configuration should be identical for the two Linux kernels. <br>
-How to check your kernel CGROUP configuration?  
-<br> 
+How to check your kernel CGroup configuration? 
 ```
 cat /boot/config_$YOUR_KERNEL | grep CGROUP
 ```
@@ -32,7 +31,12 @@ CONFIG_CGROUP_NET_PRIO=y
 CONFIG_CGROUP_NET_CLASSID=y
 CONFIG_NAMESPACES=y
 ```
-
+Or you can use other ways to check the identical Cgroup setup of two machines. 
+```
+ls /sys/fs/cgroup
+# or
+cat /proc/cg
+```
 We strongly encourage to use the same kernel configuration
 
 # Install CRIUHET 
