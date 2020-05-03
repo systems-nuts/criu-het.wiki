@@ -11,7 +11,7 @@ KERNEL CONFIGURATION
 ```
 We strongly encourage to use the same kernel configuration
 
-# CRIUHET 
+# Install CRIUHET 
 Install **CRIUHET** on both (virtual) machines.
 1. Install dependencies first
 ```
@@ -38,7 +38,7 @@ $ git clone https://github.com/systems-nuts/hcontainer-hello.git
 $ git clone https://github.com/systems-nuts/hcontainer-redis.git
 ```
 
-# Popcorn-Compiler (optional)
+# Install Popcorn Compiler (optional)
 Follow the instruction at [README](https://github.com/systems-nuts/popcorn-compiler/blob/criu/README) to install the popcorn compiler toolchain. 
 The Popcorn Compiler toolchain is necessary to compile source code for heterogeneous ISA migration.
 
