@@ -45,7 +45,8 @@ qemu-system-x86_64 --enable-kvm -m 2046 -smp 8 -hda x86.img -netdev tap,id=xxx,i
 ```
 vim /etc/network/interfaces    
 #An example setup. make sure address is in the same LAN with your host machine
-#    iface $net_interface inet static   $net_interface can be observed by command ifconfig
+#the $net_interface can be observed by command ifconfig
+#    iface $net_interface inet static  
 #        address 10.4.4.100
 #        netmask 255.255.255.0
 /etc/init.d/networking restart
@@ -91,7 +92,8 @@ qemu-system-aarch64 -cpu cortex-a57 -smp 8 -m 2048 -M virt -bios QEMU_EFI.fd -dr
 ```
 vim /etc/network/interfaces    
 #An example setup. make sure address is in the same LAN with your host machine
-#    iface $net_interface inet static   $net_interface can be observed by command ifconfig
+#the $net_interface can be observed by command ifconfig
+#    iface $net_interface inet static 
 #        address 10.4.4.101
 #        netmask 255.255.255.0
 /etc/init.d/networking restart
