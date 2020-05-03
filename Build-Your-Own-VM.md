@@ -15,7 +15,7 @@ wget http://cdimage.ubuntu.com/releases/16.04/release/ubuntu-16.04.4-server-arm6
 wget http://releases.linaro.org/reference-platform/enterprise/16.12/uefi/release/qemu64/QEMU_EFI.fd
 ```
 
-Build an x86 image
+Build a x86 Image
 ------------------
 
 - Create x86 image hard disk 
@@ -43,12 +43,13 @@ qemu-system-x86_64 --enable-kvm -m 2046 -smp 8 -hda x86.img -netdev tap,id=xxx,i
 ```
 - Config nameserver and network
 ```
+**TODOOO**
 vim /etc/network/interfaces
 /etc/init.d/networking restart
 vim /etc/resolve.conf
 ```
 
-Build an aarch64 image
+Build an aarch64 Image
 ----------------------
 
 - Create arm image hard disk 
@@ -78,12 +79,13 @@ qemu-system-aarch64 -cpu cortex-a57 -smp 8 -m 2048 -M virt -bios QEMU_EFI.fd -dr
 ```
 - Config nameserver and network
 ```
+**TODOOO**
 vim /etc/network/interfaces
 /etc/init.d/networking restart
 vim /etc/resolve.conf
 ```
 
-## Kernel
+# Kernel Installation
 Once your VM is set up, it is possible that the original kernel may not support migration between two machines. Thus, to compile and install the same or closer version kernel on both VM is important. (H-Container doesn't require equivalent kernel on both side, but different kernel may cause migration to fail)<br>
 
 If you also would like to try the [Popcorn Linux project](http://www.popcornlinux.org/), check [Popcorn kernel](https://github.com/systems-nuts/popcorn-kernel/wiki)
