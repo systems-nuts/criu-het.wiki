@@ -5,6 +5,8 @@ The goal of **CRIUHET** is to implement **process migration among different ISA 
 
 Few instructions can be found at [https://github.com/systems-nuts/criu-het](https://github.com/systems-nuts/criu-het), this Wiki provides detailed instructions about how to setup **CRIUHET** and how to create applications that can be used migrated among CPUs of diverse ISA by **CRIUHET**.
 
+**CRIUHET** is the result of a collaboration between different groups (systems-nuts/Stevens and SSRG/VT).
+
 # Overview
 [[Build your VM|Build your VM]] page explains how to build two virtual machines (VMs), one x86_64 and one aarch64. Although **CRIUHET** can be tested on bare-metal, someone may prefer to use VMs, creating the VMs is optional. The [[Pre-requisites|Pre-requisites]] page explains how to install **CRIUHET**, on VMs or on two real-machines -- there is no actual difference in the procedure.
 
