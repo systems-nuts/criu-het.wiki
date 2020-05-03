@@ -24,5 +24,5 @@ Available Wiki pages:
 
 # Additional Material
 - We provide a [H-Container Tutorial](https://github.com/systems-nuts/hcontainer-tutorial) based on Docker 
-- We provide a tutorial for [Redis Server Migration On AWS](https://github.com/systems-nuts/hcontainer-redis-aws)  (based on Docker)
+- We provide a tutorial for [Redis Server Migration On AWS](https://github.com/systems-nuts/hcontainer-redis-aws)  
 - Here the H-Container paper presented at [VEE 2020](https://dl.acm.org/doi/10.1145/3381052.3381321) 
