@@ -82,3 +82,21 @@ vim /etc/network/interfaces
 /etc/init.d/networking restart
 vim /etc/resolve.conf
 ```
+
+## Kernel
+Once your VM is set up, it is possible that the original kernel may not support migration between two machines. Thus, to compile and install the same or closer version kernel on both VM is important. (H-Container doesn't require equivalent kernel on both side, but different kernel may cause migration to fail)<br>
+
+If you also would like to try the [Popcorn Linux project](http://www.popcornlinux.org/), check [Popcorn kernel](https://github.com/systems-nuts/popcorn-kernel/wiki)
+
+If you only want to try H-Container, a vanilla kernel would be fine.  
+```
+wget https://cdn.kernel.org/pub/linux/kernel/v4.x/linux-4.14.178.tar.xz
+tar -xzvf linux-4.14.178.tar.xz
+cd linux-4.14.178
+make defconfig
+make
+make modules_install 
+make install
+```
+**Note** Please use default configuration on both VM, but if you would like to alter some configurations, please be sure the CGROUP configuration of both VM should be equivalent. 
+
