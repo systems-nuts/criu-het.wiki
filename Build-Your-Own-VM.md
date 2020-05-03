@@ -43,10 +43,20 @@ qemu-system-x86_64 --enable-kvm -m 2046 -smp 8 -hda x86.img -netdev tap,id=xxx,i
 ```
 - Config nameserver and network
 ```
-**TODOOO**
-vim /etc/network/interfaces
+vim /etc/network/interfaces    
+#An example setup. make sure address is in the same LAN with your host machine
+#    iface $net_interface inet static   $net_interface can be observed by command ifconfig
+#        address 10.4.4.100
+#        netmask 255.255.255.0
 /etc/init.d/networking restart
 vim /etc/resolve.conf
+#An example setup. If your DNS server support DDNS, otherwise please check your DNS server
+#    nameserver  8.8.8.8
+
+route add default gw $gateway
+#This will add a gateway. For example, if your gateway is 10.4.4.1, and the host is 10.4.4.2
+#VM x86 is 10.4.4.100, VM arm is 10.4.4.101
+#route add default gw 10.4.4.1
 ```
 
 Build an aarch64 Image
@@ -79,10 +89,20 @@ qemu-system-aarch64 -cpu cortex-a57 -smp 8 -m 2048 -M virt -bios QEMU_EFI.fd -dr
 ```
 - Config nameserver and network
 ```
-**TODOOO**
-vim /etc/network/interfaces
+vim /etc/network/interfaces    
+#An example setup. make sure address is in the same LAN with your host machine
+#    iface $net_interface inet static   $net_interface can be observed by command ifconfig
+#        address 10.4.4.101
+#        netmask 255.255.255.0
 /etc/init.d/networking restart
 vim /etc/resolve.conf
+#An example setup. If your DNS server support DDNS, otherwise please check your DNS server
+#    nameserver  8.8.8.8
+
+route add default gw $gateway
+#This will add a gateway. For example, if your gateway is 10.4.4.1, and the host is 10.4.4.2
+#VM x86 is 10.4.4.100, VM arm is 10.4.4.101
+#route add default gw 10.4.4.1
 ```
 
 # Kernel Installation
