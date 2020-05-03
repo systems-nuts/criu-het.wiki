@@ -119,4 +119,4 @@ CONFIG_NET_CLS_CGROUP=m
 CONFIG_CGROUP_NET_PRIO=y
 CONFIG_CGROUP_NET_CLASSID=y
 ```
-Detail please check [CRIU issues453](https://github.com/checkpoint-restore/criu/issues/453#issuecomment-373208231) and [CRIU CGROUP](https://criu.org/CGroups)
+**More info: **please check [CRIU issues453](https://github.com/checkpoint-restore/criu/issues/453#issuecomment-373208231) and [CRIU CGROUP](https://criu.org/CGroups)
