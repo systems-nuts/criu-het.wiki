@@ -6,20 +6,20 @@ The goal of **CRIUHET** is to implement **process migration among different ISA 
 Few instructions can be found at [https://github.com/systems-nuts/criu-het](https://github.com/systems-nuts/criu-het), this Wiki provides detailed instructions about how to setup **CRIUHET** and how to create applications that can be used migrated among CPUs of diverse ISA by **CRIUHET**.
 
 # Overview
-[[Build your VM|Build your VM]] page explains how to build two virtual machines (VMs), one x86_64 and one aarch64 to test CRIUHET. The [[Pre-requisites|Pre-requisites]] page, explains how to install CRIUHET on each VM or on two real-machine (there is no actual difference in the procedure).
+[[Build your VM|Build your VM]] page explains how to build two virtual machines (VMs), one x86_64 and one aarch64. Although **CRIUHET** can be tested on bare-metal, someone may prefer to use VMs, creating the VMs is optional. The [[Pre-requisites|Pre-requisites]] page explains how to install **CRIUHET**, on VMs or on two real-machines -- there is no actual difference in the procedure.
 
-There are two examples, namely [[Hello-World|Hello-World]] and [[Redis Server|Redis Server]]. Each  explain how to do the various steps for migration (eventually using scripts)<br><br> The scripts are available at [Popcorn-Tutorial-NonDocker-Migration](https://github.com/systems-nuts/hcontainer-tutorial/tree/master/non-docker-migration) along with other scripts, including [CRIUHET-live_migration](https://github.com/systems-nuts/hcontainer-tutorial/tree/master/live-migration) and [Docker_migration](https://github.com/systems-nuts/hcontainer-tutorial/blob/master/README.md) <br><br>
-Several wiki pages you may want to read:
+There are two examples, namely [[Hello-World|Hello-World]] and [[Redis Server|Redis Server]]. Fro each example, the instruction guides you through the various steps for migration (eventually using scripts). The scripts are available at [Popcorn-Tutorial-NonDocker-Migration](https://github.com/systems-nuts/hcontainer-tutorial/tree/master/non-docker-migration) along with other scripts, including [CRIUHET-live_migration](https://github.com/systems-nuts/hcontainer-tutorial/tree/master/live-migration) and [Docker_migration](https://github.com/systems-nuts/hcontainer-tutorial/blob/master/README.md)
 
+Available Wiki pages:
 - Setup
-  - [[Build your VM|Build your VM]]
+  - [[Build your VM|Build your VM]] (optional)
   - [[Pre-requisites|Pre-requisites]]
 - Examples
   - [[Hello-World|Hello-World]]
   - [[Redis Server|Redis Server]]
 
 
-## More
+# More
 1. We provide a [H-Container Tutorial](https://github.com/systems-nuts/hcontainer-tutorial) based on Docker 
 2. There is a test script of [Redis Server Migration On AWS](https://github.com/systems-nuts/hcontainer-redis-aws) 
 3. Still not enough? Here is the H-Container [Paper](https://dl.acm.org/doi/10.1145/3381052.3381321) 
