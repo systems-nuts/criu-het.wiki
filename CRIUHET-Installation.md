@@ -5,7 +5,7 @@ In our test case we used the following with identical Cgroup configuration
 - x84-64 : Linux version 4.15.0-96-generic 
 - aarch64: Linux version 4.15.10 
 
-TODO add here the identical kernel configuration options
+CGROUP should have the identical kernel configuration options
 ```
 CONFIG_CGROUPS=y
 CONFIG_BLK_CGROUP=y
