@@ -35,7 +35,7 @@ Or you can use other ways to check the identical Cgroup setup of two machines.
 ```
 ls /sys/fs/cgroup
 # or
-cat /proc/cg
+cat /proc/cgroups
 ```
 We strongly encourage to use the same kernel configuration
 
