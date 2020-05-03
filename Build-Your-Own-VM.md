@@ -98,5 +98,25 @@ make
 make modules_install 
 make install
 ```
-**Note** Please use default configuration on both VM, but if you would like to alter some configurations, please be sure the CGROUP configuration of both VM should be equivalent. 
+**Note** Please use default configuration on both VM, but if you would like to alter some configurations, please be sure the CGROUP configuration of both VM should be equivalent. <br>
+The CGROUP configuration should be equivalent. Detail please check [CRIU issues453](https://github.com/checkpoint-restore/criu/issues/453#issuecomment-373208231) and [CRIU CGROUP](https://criu.org/CGroups)
+```
+CONFIG_CGROUPS=y
+CONFIG_BLK_CGROUP=y
+CONFIG_CGROUP_WRITEBACK=y
+CONFIG_CGROUP_SCHED=y
+CONFIG_CGROUP_PIDS=y
+CONFIG_CGROUP_RDMA=y
+CONFIG_CGROUP_FREEZER=y
+CONFIG_CGROUP_HUGETLB=y
+CONFIG_CGROUP_DEVICE=y
+CONFIG_CGROUP_CPUACCT=y
+CONFIG_CGROUP_PERF=y
+CONFIG_CGROUP_BPF=y
+CONFIG_SOCK_CGROUP_DATA=y
+CONFIG_NETFILTER_XT_MATCH_CGROUP=m
+CONFIG_NET_CLS_CGROUP=m
+CONFIG_CGROUP_NET_PRIO=y
+CONFIG_CGROUP_NET_CLASSID=y
+```
 
