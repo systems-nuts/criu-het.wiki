@@ -5,9 +5,13 @@ In our test case we used the following with identical Cgroup configuration
 - x84-64 : Linux version 4.15.0-96-generic 
 - aarch64: Linux version 4.15.10 
 
-CGROUP kernel configuration should be identical for the two Linux kernels. 
-**HOW TO CHECK THIS?**
-
+CGROUP kernel configuration should be identical for the two Linux kernels. <br>
+How to check your kernel CGROUP configuration?  
+<br> 
+```
+cat /boot/config_$YOUR_KERNEL | grep CGROUP
+```
+This is our test case configuration
 ```
 CONFIG_CGROUPS=y
 CONFIG_BLK_CGROUP=y
@@ -28,6 +32,7 @@ CONFIG_CGROUP_NET_PRIO=y
 CONFIG_CGROUP_NET_CLASSID=y
 CONFIG_NAMESPACES=y
 ```
+
 We strongly encourage to use the same kernel configuration
 
 # Install CRIUHET 
