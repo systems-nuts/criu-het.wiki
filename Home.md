@@ -17,9 +17,11 @@ Available Wiki pages:
 - Setup
   - [[Build your own VM|Build Your Own VM]] (optional)
   - [[CRIUHET Installation|CRIUHET Installation]]
-- Examples
+- Migration Examples
   - [[Hello-World|Hello-World]]
   - [[Redis Server|Redis Server]]
+- Live-migration Example(s)
+  - TODO
 
 
 # Additional Material
