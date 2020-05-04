@@ -1,44 +1,23 @@
 # Environment Setup
-In order to use **CRIUHET**, the Linux kernel on each machine should be similarly configured. If two machines have a different kernel versions/configurations, the Cgroup setups will probably differs, which may cause the **CRIUHET** migration to fail. An example: [CRIU issues 453](https://github.com/checkpoint-restore/criu/issues/453)
+In order to use **CRIUHET**, the Linux kernel on each machine should be similarly configured. If two machines have different kernel versions/configurations, the Cgroup setups will probably differ, which may cause a **CRIUHET** migration to fail. This is true also for vanilla **CRIU**, see for example: [CRIU issues 453](https://github.com/checkpoint-restore/criu/issues/453)
 
-In our test case we used the following with identical Cgroup configuration
+In our test case we used the following Linux kernel versions with identical Cgroup configuration:
 - x84-64 : Linux version 4.15.0-96-generic 
 - aarch64: Linux version 4.15.10 
 
-CGROUP kernel configuration should be identical for the two Linux kernels. <br>
-How to check your kernel CGROUP configuration? 
+Th Cgroup configuration of each Linux kernel can be checked in several ways. The easiest, is to cat the content of your Linux kernel configuration grepping for the CGROUP string:
 ```
 cat /boot/config_$YOUR_KERNEL | grep CGROUP
 ```
-This is our test case configuration
-```
-CONFIG_CGROUPS=y
-CONFIG_BLK_CGROUP=y
-CONFIG_CGROUP_WRITEBACK=y
-CONFIG_CGROUP_SCHED=y
-CONFIG_CGROUP_PIDS=y
-CONFIG_CGROUP_RDMA=y
-CONFIG_CGROUP_FREEZER=y
-CONFIG_CGROUP_HUGETLB=y
-CONFIG_CGROUP_DEVICE=y
-CONFIG_CGROUP_CPUACCT=y
-CONFIG_CGROUP_PERF=y
-CONFIG_CGROUP_BPF=y
-CONFIG_SOCK_CGROUP_DATA=y
-CONFIG_NETFILTER_XT_MATCH_CGROUP=m
-CONFIG_NET_CLS_CGROUP=m
-CONFIG_CGROUP_NET_PRIO=y
-CONFIG_CGROUP_NET_CLASSID=y
-CONFIG_NAMESPACES=y
-```
-Or you can use other ways to check the identical Cgroup setup of two machines. 
+
+Another way to check the Cgroup configuration is to use /proc or /sys as shown below:
 ```
 #check the CGROUP subsystem
 ls /sys/fs/cgroup
 #or through the /proc interface
 cat /proc/cgroups
 ```
-We strongly encourage to use the same kernel configuration
+We strongly encourage to use the same Cgroup kernel configuration. If the configuration is different, please refer to [[Build your own VM|Build Your Own VM]] page for instructions on how to recompile and reinstall the Linux kernel.
 
 # Install CRIUHET 
 Install **CRIUHET** on both (virtual) machines.
@@ -49,7 +28,7 @@ $ sudo apt-get install -y protobuf-c-compiler libprotobuf-c-dev gcc build-essent
 bsdmainutils python git-core asciidoc make htop curl supervisor cgroup-lite libapparmor-dev libseccomp-dev   
 libprotobuf-dev libaio-dev apparmor libnet1-dev protobuf-compiler python-protobuf libnl-3-dev libcap-dev
 ```
-2. Compile an install [CRIU-het](https://github.com/systems-nuts/criu-het/blob/crit-in-criu/README.md)
+2. Compile and install [CRIU-het](https://github.com/systems-nuts/criu-het/blob/crit-in-criu/README.md)
 ```
 $ git clone https://github.com/systems-nuts/criu-het.git 
 $ make 
