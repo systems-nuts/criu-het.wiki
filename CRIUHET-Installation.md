@@ -56,3 +56,6 @@ $ git clone  https://github.com/systems-nuts/popcorn-compiler.git
 $ git checkout criu 
 ```
 **Note**: Popcorn Compiler only supports C language, Popcorn library and the program should be statically linked.
+
+# Setup a Shared File System (optional)
+In order to simplify checkpoint/restore migration, which require checkpoint image files to be transferred between two machines, it is recommended to setup a shared file system between the machines involved in the application migration. Any shared/distributed/network file system can be used. The checkpoint should be saved on a directory mounted on the shared file system.
