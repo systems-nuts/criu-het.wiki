@@ -15,6 +15,74 @@ wget http://cdimage.ubuntu.com/releases/16.04/release/ubuntu-16.04.4-server-arm6
 wget http://releases.linaro.org/reference-platform/enterprise/16.12/uefi/release/qemu64/QEMU_EFI.fd
 ```
 
+Set Up the Host Network Interface
+---------------------------------
+
+To provide network interfaces to the host and VMs at the same time, we make the host's NIC as a bridged interface and tap VMs' NICs to the bridged interface. We assume the host uses 10.4.4.10, x86 VM 10.4.4.100, and ARM VM 10.4.4.101 in 10.4.4.0/24 subnet. Change `address`, `netmask`, `gateway` and `dns-nameservers` fields accordingly if you want to use other IP addresses/subnet.
+
+
+- Install bridge-related utilities:
+```
+$ sudo apt-get install bridge-utils
+```
+
+- Edit `/etc/network/interfaces` to setup the host's eth0 as a bridged interface:
+```
+$ sudo vim /etc/network/interfaces
+        ...
+auto eth0
+iface eth0 inet manual
+
+auto br0
+iface br0 inet static
+    address 10.4.4.10
+    netmask 255.255.255.0
+    gateway 10.4.4.1
+    dns-nameservers 8.8.8.8
+    bridge_ports eth0
+    bridge_stp off
+    bridge_fd 0
+    bridge_maxwait 0
+        ...
+```
+
+- Allow IP forwarding at the host
+```
+$ sudo vi /etc/sysctl.conf
+...
+net.ipv4.ip_forward = 1
+net.ipv4.conf.default.rp_filter=0
+net.ipv4.conf.all.rp_filter=0
+...
+
+$ sudo sysctl -p /etc/sysctl.conf 
+```
+
+- Reload the NIC configuration.
+```
+$ sudo /etc/init.d/networking restart
+```
+
+- NIC configuration should be like:
+```
+$ brctl show
+ bridge name        bridge id                STP enabled       interfaces
+ br0                8000.0cc47adec9ca        no                eth0
+
+$ sudo ifconfig
+br0       Link encap:Ethernet  HWaddr 0c:c4:7a:de:c9:ca
+          inet addr:10.4.4.10  Bcast:10.4.4.255  Mask:255.255.255.0
+          UP BROADCAST RUNNING MULTICAST  MTU:1500  Metric:1
+        ...
+
+eth0      Link encap:Ethernet  HWaddr 0c:c4:7a:de:c9:ca
+          UP BROADCAST RUNNING MULTICAST  MTU:1500  Metric:1
+        ...
+```
+
+- Also, the host should be able to connect to the Internet as it was.
+
+
 Build a x86 Image
 ------------------
 
@@ -116,6 +184,9 @@ route add default gw $gateway
 #VM x86 is 10.4.4.100, VM arm is 10.4.4.101
 #route add default gw 10.4.4.1
 ```
+
+# Test Network Setup
+At this point you should be able to ping the x86 VM from the ARM VM. If that is not the case you may want to check again your bridge setup. A working network setup between VMs is fundamental to transfer the checkpoint image files between them during migration.
 
 # Kernel Installation
 Once your VM is set up, it is possible that the original kernel may not support migration between two machines. Thus, to compile and install the same or closer version kernel on both VM is important. (H-Container doesn't require equivalent kernel on both side, but different kernel may cause migration to fail)<br>
