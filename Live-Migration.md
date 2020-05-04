@@ -32,9 +32,12 @@ We only pre-dump once, if you want to try more, following these materials: [Iter
 cd /tmp 
 # The dir store the pre-dumped imgaes
 mkdir predump 
+
 # Get the process ID of the running redis-server
 PID=$(ps -A | grep redis-server | awk '{print $1}' | sed -n '1p') 
+
 sudo criu-het pre-dump --arch aarch64  -t $PID --images-dir predump  --track-mem --shell-job --tcp-established
+
 # Copy all pre-dumped images and application binaries to the target machine
 scp -r live-redis $TARGET_MACHINE:/tmp  
 scp -r predump $TARGET_MACHINE:/tmp 
@@ -43,11 +46,15 @@ scp -r predump $TARGET_MACHINE:/tmp
 ```
 # Final dump, reference the previous dump
 sudo criu-het dump --arch aarch64 -j -t $PID --images-dir realdump/  --track-mem --shell-job --tcp-established --prev-images-dir ../predump 
+
 # remove the soft link, it may broken after transfering to another machine
 sudo rm -r /tmp/realdump/parent
+
 # Send the final dumped images
 sudo scp -r /tmp/realdump $TARGET_MACHINE:/tmp  
+
 ssh $TARGET_MACHINE "cp /tmp/live-redis/redis-server_aarch64 /tmp/live-redis/redis-server"
+
 # Re-create the soft-link in target machine
 ssh $TARGET_MACHINE "cd /tmp/realdump/ ; ln -s ../predump/ parent"
 ```
@@ -55,6 +62,7 @@ ssh $TARGET_MACHINE "cd /tmp/realdump/ ; ln -s ../predump/ parent"
 ### Restore
 ```
 ssh $TARGET_MACHINE "cd /tmp; sudo criu-het restore -j --tcp-established --images-dir realdump/ "
+
 # You can check the migration by call redis-cli 
 /tmp/redis-cli -h $TARGET_MACHINE -p 6379 get POPCORN 
 >> NROCPOP 
