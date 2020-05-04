@@ -1,11 +1,11 @@
-#Live migration 
+# Live migration 
 
 Pre-copy live migration is available. We are going to explain how to achieve a live migration, it is worth mentioning that this example is an ideal situation of how to use pre-copy. Since the aarch64 doesn't support [Memory changes tracking](https://criu.org/Memory_changes_tracking), so the live migration current only works from x86 to arm. 
 <br>
-##Redis Example:
+## Redis Example:
 This example is based on Redis server. You can find everything in [here](https://github.com/systems-nuts/hcontainer-tutorial/tree/master/live-migration) and there is a script available. 
 
-###Prepare Redis
+### Prepare Redis
 ```
 https://github.com/systems-nuts/hcontainer-tutorial.git
 ## Move all the related file to the /tmp
@@ -26,7 +26,7 @@ cd /tmp/live-redis; ./redis-server --daemonize yes
 /tmp/redis-cli set POPCORN NRPCPOP 
 ```
 
-###Pre-dump
+### Pre-dump
 We only pre-dump once, if you want to try more, following these materials: [Iterative migration](https://criu.org/Iterative_migration) and [Issue#1004](https://github.com/checkpoint-restore/criu/issues/1004#issuecomment-605421792)
 ```
 cd /tmp 
@@ -39,7 +39,7 @@ sudo criu-het pre-dump --arch aarch64  -t $PID --images-dir predump  --track-mem
 scp -r live-redis $TARGET_MACHINE:/tmp  
 scp -r predump $TARGET_MACHINE:/tmp 
 ```
-###Final-dump
+### Final-dump
 ```
 ## Final dump, reference the previous dump
 sudo criu-het dump --arch aarch64 -j -t $PID --images-dir realdump/  --track-mem --shell-job --tcp-established --prev-images-dir ../predump 
@@ -52,12 +52,16 @@ ssh $TARGET_MACHINE "cp /tmp/live-redis/redis-server_aarch64 /tmp/live-redis/red
 ssh $TARGET_MACHINE "cd /tmp/realdump/ ; ln -s ../predump/ parent"
 ```
 
-## Restore
+### Restore
 ```
 ssh $TARGET_MACHINE "cd /tmp; sudo criu-het restore -j --tcp-established --images-dir realdump/ "
 ## You can check the migration by call redis-cli 
 /tmp/redis-cli -h $TARGET_MACHINE -p 6379 get POPCORN 
 >> NROCPOP 
 ```
-
+### Use script
+```
+### The script is only for test the live migration.
+./live_migration.sh $TARGET_MACHINE
+```
  
