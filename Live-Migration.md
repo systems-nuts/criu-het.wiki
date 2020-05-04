@@ -1,6 +1,6 @@
 # Live migration 
 
-Pre-copy live migration is available. We are going to explain how to achieve a live migration, it is worth mentioning that this example is an ideal situation of how to use pre-copy. Since the aarch64 doesn't support [Memory changes tracking](https://criu.org/Memory_changes_tracking), so the live migration current only works from x86 to arm. 
+Pre-copy live migration is available. We are going to explain how to achieve a live migration, it is worth mentioning that this example is an ideal situation (there is no memory change after pre-dump) of how to use pre-copy. Since the aarch64 doesn't support [Memory changes tracking](https://criu.org/Memory_changes_tracking), so the live migration current only works from x86 to arm. 
 <br>
 ## Redis Example:
 This example is based on Redis server. You can find everything in [here](https://github.com/systems-nuts/hcontainer-tutorial/tree/master/live-migration) and there is a script available. 
