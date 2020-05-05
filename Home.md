@@ -17,11 +17,11 @@ Available Wiki pages:
 - Setup
   - [[Build your own VM|Build Your Own VM]] (optional)
   - [[CRIUHET Installation|CRIUHET Installation]]
-- Migration Examples
+- Checkpoint/restore Migration Examples
   - [[Hello-World|Hello-World]]
   - [[Redis Server|Redis Server]]
 - Live-migration Example(s)
-  - [[Redis Server Live-migration|Live migration]]
+  - [[Redis Server (Live-migration)|Live Migration]]
 
 
 # Additional Material
