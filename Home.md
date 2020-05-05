@@ -21,7 +21,7 @@ Available Wiki pages:
   - [[Hello-World|Hello-World]]
   - [[Redis Server|Redis Server]]
 - Live-migration Example(s)
-  - [[Redis Server (Live-migration)|Live Migration]]
+  - [[Redis Server (Live-migration)|Redis Server Live Migration]]
 
 
 # Additional Material
