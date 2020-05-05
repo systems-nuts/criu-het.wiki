@@ -1,13 +1,15 @@
-# Live migration 
 
-Pre-copy live migration is available. We are going to explain how to achieve a live migration, it is worth mentioning that this example is an ideal situation (there is no memory change after pre-dump) of how to use pre-copy. Since the aarch64 doesn't support [Memory changes tracking](https://criu.org/Memory_changes_tracking), so the live migration current only works from x86 to arm. 
-<br>
-## Redis Example:
-This example is based on Redis server. You can find everything you need in [here](https://github.com/systems-nuts/hcontainer-tutorial/tree/master/live-migration) and also there is a script available. 
+**CRIUHET** supports CRIU's pre-copy live migration. Here we are going to explain how to perform live migration.
 
-### Prepare Redis
+It is worth mentioning that this example is an ideal situation (there are no memory change after pre-dump). Since the aarch64 doesn't support [Memory changes tracking](https://criu.org/Memory_changes_tracking), the live migration current only works from an x86 machine to an ARM machine. 
+
+# Redis Example
+This example is based on Redis server. You can find everything you need in [here](https://github.com/systems-nuts/hcontainer-tutorial/tree/master/live-migration) including a script to help you with the migration.
+
+## Prepare Redis
 ```
 https://github.com/systems-nuts/hcontainer-tutorial.git
+
 # Move all the related file to the /tmp
 cd hcontainer-tutorial/live-migration
 cp -r live-redis/tmp
@@ -59,7 +61,7 @@ ssh $TARGET_MACHINE "cp /tmp/live-redis/redis-server_aarch64 /tmp/live-redis/red
 ssh $TARGET_MACHINE "cd /tmp/realdump/ ; ln -s ../predump/ parent"
 ```
 
-### Restore
+## Restore
 ```
 ssh $TARGET_MACHINE "cd /tmp; sudo criu-het restore -j --tcp-established --images-dir realdump/ "
 
