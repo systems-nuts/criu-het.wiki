@@ -54,7 +54,7 @@ $ git checkout heterogeneous-simplified
 $ make 
 $ make install
 ```
-4. Install pip2 in Ubuntu 20.04 refer to [https://linuxize.com/post/how-to-install-pip-on-ubuntu-20.04/ ](pip)
+4. Install pip2 in Ubuntu 20.04 refer to [pip](https://linuxize.com/post/how-to-install-pip-on-ubuntu-20.04/ )
 
 5. Install Python dependencies
 ```
