@@ -34,6 +34,34 @@ $ git clone https://github.com/systems-nuts/criu-het.git
 $ make 
 $ make install
 ```
+# Install CRIUHET in Ubuntu 20.04 LTS 
+
+1. requirement: gcc-7 (optional) **gcc-9 will generate warnings and will be treated as error, for easy compile please choose gcc-7 or change the compile option**
+```
+$ sudo apt-get install gcc-7
+```
+2. Install dependencies first
+```
+$ sudo apt-get update
+$ sudo apt-get install -y protobuf-c-compiler libprotobuf-c-dev gcc build-essential    
+bsdmainutils python git-core asciidoc make htop curl supervisor cgroup-lite libapparmor-dev libseccomp-dev   
+libprotobuf-dev libaio-dev apparmor libnet1-dev protobuf-compiler python-protobuf libnl-3-dev libcap-dev
+```
+3. Compile and install [CRIU-het](https://github.com/systems-nuts/criu-het/blob/crit-in-criu/README.md)
+```
+$ git clone https://github.com/systems-nuts/criu-het.git 
+$ git checkout heterogeneous-simplified 
+$ make 
+$ make install
+```
+4. Install pip2 in Ubuntu 20.04 refer to [https://linuxize.com/post/how-to-install-pip-on-ubuntu-20.04/ ](pip)
+
+5. Install Python dependencies
+```
+$ apt-get install python-dev  build-essential libssl-dev libffi-dev  libxml2-dev libxslt1-dev zlib1g-dev 
+$ pip install ipaddress 
+$ pip install pyfastcopy 
+``` 
 
 # Install the test binaries
 Test binaries have to be installed only on one (virtual) machine, we do this on the x86
