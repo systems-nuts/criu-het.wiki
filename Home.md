@@ -29,5 +29,5 @@ Available Wiki pages:
 - Tutorial video on [Popcorn Linux YouTube channel](https://www.youtube.com/watch?v=Gj9L169hg50)
 
 # Additional Material
-- H-Container [paper](https://dl.acm.org/doi/10.1145/3381052.3381321) accepted at [VEE 2020](https://conf.researchr.org/home/vee-2020)
-- H-Container paper presentation [video](https://www.youtube.com/watch?v=H0cKvYV9O4s) at [VEE 2020](https://conf.researchr.org/home/vee-2020)
+- H-Container paper accepted at [VEE 2020](https://conf.researchr.org/home/vee-2020) [https://dl.acm.org/doi/10.1145/3381052.3381321](https://dl.acm.org/doi/10.1145/3381052.3381321)
+- H-Container paper presentation video at [VEE 2020](https://conf.researchr.org/home/vee-2020) [https://www.youtube.com/watch?v=H0cKvYV9O4s](https://www.youtube.com/watch?v=H0cKvYV9O4s)
