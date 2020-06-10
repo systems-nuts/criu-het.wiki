@@ -20,14 +20,14 @@ Available Wiki pages:
 - Checkpoint/restore Migration Examples
   - [[Hello-World|Hello-World]]
   - [[Redis Server|Redis Server]]
-- Checkpoint/restore Migration Examples on Cloud
-  - [Redis Server Migration On AWS](https://github.com/systems-nuts/hcontainer-redis-aws)
 - Live-migration Example(s)
   - [[Redis Server (Live-migration)|Redis Server Live Migration]]
+- Cloud Checkpoint/restore Migration Example(s)
+  - [Redis Server Migration On AWS](https://github.com/systems-nuts/hcontainer-redis-aws)
 
 # Docker 
 - [H-Container Tutorial](https://github.com/systems-nuts/hcontainer-tutorial) based on Docker 
-- Tutorial video on [Popcorn Linux YouTube channel](https://www.youtube.com/watch?v=Gj9L169hg50)
+- H-Container Tutorial based on Docker video on [Popcorn Linux YouTube channel](https://www.youtube.com/watch?v=Gj9L169hg50)
 
 # Additional Material
 - H-Container [paper](https://dl.acm.org/doi/10.1145/3381052.3381321) accepted at VEE 2020 conference 
