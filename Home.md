@@ -22,7 +22,7 @@ Available Wiki pages:
   - [[Redis Server|Redis Server]]
 - Live-migration Example(s)
   - [[Redis Server (Live-migration)|Redis Server Live Migration]]
-- Cloud Checkpoint/restore Migration Example(s)
+- **Cloud** Checkpoint/restore Migration Example(s)
   - [Redis Server Migration On AWS](https://github.com/systems-nuts/hcontainer-redis-aws)
 
 # Docker 
