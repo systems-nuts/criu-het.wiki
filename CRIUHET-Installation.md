@@ -31,6 +31,8 @@ libprotobuf-dev libaio-dev apparmor libnet1-dev protobuf-compiler python-protobu
 2. Compile and install [CRIU-het](https://github.com/systems-nuts/criu-het/blob/crit-in-criu/README.md)
 ```
 $ git clone https://github.com/systems-nuts/criu-het.git 
+$ cd criu-het
+$ git checkout heterogeneous-simplified
 $ make 
 $ make install
 ```
@@ -58,6 +60,7 @@ $ pip install pyfastcopy
 5. Compile and install [CRIU-het](https://github.com/systems-nuts/criu-het/blob/crit-in-criu/README.md)
 ```
 $ git clone https://github.com/systems-nuts/criu-het.git 
+$ cd criu-het
 $ git checkout heterogeneous-simplified 
 $ make 
 $ make install
