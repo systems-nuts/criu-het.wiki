@@ -25,10 +25,11 @@ Available Wiki pages:
 - **Cloud** Checkpoint/restore Migration Example(s)
   - [Redis Server Migration On AWS](https://github.com/systems-nuts/hcontainer-redis-aws)
 
-# Docker 
+# H-Container
 
-**WHAT IS H-CONTAINER???**
+**CRIUHET** is one of the main components of the [H-Container project](https://github.com/systems-nuts/hcontainer-tutorial/wiki). H-Container uses **CRIUHET** together with Docker to enable Heterogeneous-ISA deployments and migration.
 
+- [H-Container Project](https://github.com/systems-nuts/hcontainer-tutorial/wiki) introduction and tutorial
 - [H-Container Tutorial](https://github.com/systems-nuts/hcontainer-tutorial) based on Docker 
 - H-Container Tutorial based on Docker video on [Popcorn Linux YouTube channel](https://www.youtube.com/watch?v=Gj9L169hg50)
 
