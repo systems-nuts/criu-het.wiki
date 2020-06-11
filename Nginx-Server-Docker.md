@@ -10,11 +10,11 @@ In order to keep container running, it needs args '-g daemon off;' to force it h
 ```bash
 cp -r nginx /usr/local 
 	
-cd test_nginx
+cd nginx_bin
 
 cp popcorn-nginx_x86-64 popcorn-nginx
 
-cp -r ../test_nginx /app	
+cp -r ../nginx_bin /app	
 
 docker build -t mynginx .
 
