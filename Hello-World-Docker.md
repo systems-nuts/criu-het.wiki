@@ -11,23 +11,6 @@ docker run --cap-add all -d 083c6d4dfcb3
 
 ->	a40a7eb069172dc64dc771128cce91e942656f1cfe8b4d11ac97a99b08f64fd9
 ```
-**(SKIP)If migration is from x86 to ARM, either run with "cap-add all" and stop container then restore the container, or create a container and change the capabilities in hostconfig.json file**
-```bash	
-vim hostconfig.json
-#Change the Capability option to add all capabilities. Otherwise, popcorn(latest version compiler) aarch64 binary will not run inside docker.
-
-#Replace "CapAdd":null with "CapAdd":["all"] in hostconfig.json
-
-#Restart docker to store/use configration changes
-
-service docker restart
-```
-
-(SKIP)Start the container (if using docker run --cap-add all -d %IMAGE_ID, please ignore this step, because the Container is running as detached):
-```bash	
-docker container start <Docker Container ID>
-```
-
 Notify the process, docker-popcorn-notify takes 2 arguments, the Container ID(long or short), target archtecture.
 
 ```bash
