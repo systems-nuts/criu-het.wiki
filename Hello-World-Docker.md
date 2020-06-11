@@ -41,7 +41,7 @@ Login to target machine
 ```bash
 ssh $target@x86_machine
 ```
-In target machine still need a same container **Noticed: if migration is from x86->ARM, after create a Container, user must go to the container dir to change the hostconfig.json to add capabilites. Or instead of create a container, just do '$docker run --cap-add all -d 0beb2a3a9474' then stop the container before restore.**
+In target machine still need a same container, run the image just pulled, and stop the container before the restore.
 
 ```bash	
 docker pull 123toorc/hcontainer-helloworld:hcontainer
