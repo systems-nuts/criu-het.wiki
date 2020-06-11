@@ -12,6 +12,7 @@ Few instructions can be found at [https://github.com/systems-nuts/criu-het](http
 
 There are two examples, namely [[Hello-World|Hello-World]] and [[Redis Server|Redis Server]]. For each example, the instructions guide you through the various steps for migration (eventually using scripts).
 The scripts are available at [Popcorn-Tutorial-NonDocker-Migration](https://github.com/systems-nuts/hcontainer-tutorial/tree/master/non-docker-migration) along with other scripts, including [CRIUHET-live_migration](https://github.com/systems-nuts/hcontainer-tutorial/tree/master/live-migration) and [Docker_migration](https://github.com/systems-nuts/hcontainer-tutorial/blob/master/README.md).
+To compile an executable to make it amenable of heterogeneous-ISA CPU migration it is necessary to use the [Popcorn Linux Compiler Framework](https://github.com/systems-nuts/popcorn-compiler/tree/criu) branch *criu* -- any other branch will just not work.
 
 Available Wiki pages:
 - Setup
