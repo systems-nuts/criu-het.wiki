@@ -25,7 +25,7 @@ Available Wiki pages:
   - [[Redis Server (Live-migration)|Redis Server Live Migration]]
 - **Cloud** Checkpoint/restore Migration Example(s)
   - [Redis Server Migration On AWS](https://github.com/systems-nuts/hcontainer-redis-aws)
-- Docker Checkpoint/restore Migration Examples
+- Docker Checkpoint/restore Migration Examples (**[[Pre-requsites Docker | Pre requisites Docker]]** is needed)
   - [[Hello-World Docker|Hello World Docker]]
   - [[Redis Server Docker|Redis Server Docker]]
   - [[Nginx Server Docker|Nginx Server Docker]]
