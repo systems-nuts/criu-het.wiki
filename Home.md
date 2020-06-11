@@ -28,6 +28,7 @@ Available Wiki pages:
 - Docker Checkpoint/restore Migration Examples
   - [[Hello-World Docker|Hello World Docker]]
   - [[Redis Server Docker|Redis Server Docker]]
+  - [[Nginx Server Docker|Nginx Server Docker]]
 # Docker 
 - [H-Container Tutorial](https://github.com/systems-nuts/hcontainer-tutorial) based on Docker 
 - H-Container Tutorial based on Docker video on [Popcorn Linux YouTube channel](https://www.youtube.com/watch?v=Gj9L169hg50)
