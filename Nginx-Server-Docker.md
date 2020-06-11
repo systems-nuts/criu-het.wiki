@@ -1,4 +1,5 @@
-### Example for nginx migration from x86 to ARM, The materials in [H-Container Tutorial](https://github.com/systems-nuts/hcontainer-tutorial) are needed.
+### Example for nginx migration from x86 to ARM 
+The materials in [H-Container Tutorial](https://github.com/systems-nuts/hcontainer-tutorial) are needed.
 ```
 In Dockerfile, the CMD ["./popcorn-nginx","-g","daemon off;"].
 
